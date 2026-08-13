@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fluxwire"
+version = "1.0.0"
+description = "A reactive dataflow hardware abstraction layer for microcontrollers."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+    { name = "utahisnotastate" },
+]
+keywords = [
+    "micropython",
+    "esp32",
+    "rp2040",
+    "embedded",
+    "iot",
+    "hardware",
+    "reactive",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Education",
+    "Topic :: Software Development :: Embedded Systems",
+    "Topic :: System :: Hardware",
+]
+dependencies = [
+    "mpremote>=0.4.0",
+    "esptool>=4.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/utahisnotastate/FluxWire"
+Documentation = "https://github.com/utahisnotastate/FluxWire/tree/main/docs"
+Repository = "https://github.com/utahisnotastate/FluxWire"
+Issues = "https://github.com/utahisnotastate/FluxWire/issues"
+
+[project.scripts]
+flux-deploy = "fluxwire.deploy:main"
+
+[tool.setuptools.packages.find]
+include = ["fluxwire*"]
+exclude = ["examples*", "docs*", "tests*"]
